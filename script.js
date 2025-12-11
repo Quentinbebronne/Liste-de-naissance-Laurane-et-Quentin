@@ -1,4 +1,3 @@
-
 const gifts = [
   { title: "Ensemble Little Cuttie", price: 3.5 },
   { title: "Combinaison rose Noukies 1 m", price: 10.0 },
@@ -27,8 +26,8 @@ const gifts = [
   { title: "Cododo Neste Up Kinderkraft (occasion)", price: 35.0 },
 ];
 
-const container = document.getElementById('gift-list');
 
+const container = document.getElementById('gift-list');
 gifts.forEach(g => {
   const div = document.createElement('div');
   div.className = 'gift';
